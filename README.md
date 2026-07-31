@@ -2,7 +2,7 @@
 
 A premium, dark-themed, glassmorphism personal portfolio built with React, Vite, and Tailwind CSS — featuring an interactive terminal-style hero widget, smooth scroll animations, and a fully data-driven content structure.
 
-🔗 **Live Site:** [tanish-singh-portfolio.vercel.app](https://tanish-singh-portfolio.vercel.app)
+🔗 **Live Site:** [tanish-singh.vercel.app](https://tanish-singh.vercel.app)
 
 ---
 
