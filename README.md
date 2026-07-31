@@ -22,15 +22,31 @@ A premium, dark-themed, glassmorphism personal portfolio built with React, Vite,
 
 ## Features
 
-- 🖥️ **Interactive terminal widget** in the Hero section — animated `whoami` / `tech_stack` / `achievements` boot sequence pulled live from portfolio data
-- 🎨 Dark glassmorphism UI with aurora background, gradient borders, and glow effects
-- 📱 Fully responsive — mobile, tablet, and desktop
-- 🖱️ Custom cursor, scroll progress bar, and page loader
-- 🗂️ Project cards with tilt-on-hover, screenshot thumbnails, and a detail modal
-- 📬 Working contact form via EmailJS with validation and success/error states
-- ⚡ Lazy-loaded sections for a lean initial bundle
-- ♿ Keyboard-navigable, ARIA-labeled, respects `prefers-reduced-motion`
-- 🔍 SEO meta tags, Open Graph tags, and a custom favicon
+- Interactive terminal widget in the Hero section — animated `whoami` / `tech_stack` / `achievements` boot sequence pulled live from portfolio data
+- Dark glassmorphism UI with aurora background, gradient borders, and glow effects
+- Fully responsive — mobile, tablet, and desktop
+- Custom cursor, scroll progress bar, and page loader
+- Project cards with tilt-on-hover, screenshot thumbnails, and a detail modal
+- Working contact form via EmailJS with validation and success/error states
+- Lazy-loaded sections for a lean initial bundle
+- Keyboard-navigable, ARIA-labeled, respects `prefers-reduced-motion`
+- SEO meta tags, Open Graph tags, and a custom favicon
+
+---
+
+## Screenshots
+
+> Replace the placeholders below with real screenshots once you have them —
+> just add image files under `public/assets/screenshots/` and update the
+> paths here.
+
+| Hero | Projects |
+|---|---|
+| ![Hero section screenshot](public/assets/screenshots/hero.png) | ![Projects section screenshot](public/assets/screenshots/projects.png) |
+
+| Skills | Contact |
+|---|---|
+| ![Skills section screenshot](public/assets/screenshots/skills.png) | ![Contact section screenshot](public/assets/screenshots/contact.png) |
 
 ---
 
@@ -144,6 +160,16 @@ vercel --prod
 
 ---
 
+## Roadmap
+
+- [ ] Add real project screenshots (currently AI-generated mockups)
+- [ ] Add real professional headshot to About section
+- [ ] Add work experience section once available
+- [ ] Add a blog / writing section
+- [ ] Add dark/light theme toggle
+
+---
+
 ## Accessibility & Performance Notes
 
 - Respects `prefers-reduced-motion` (shortens/disables animation durations)
@@ -153,6 +179,33 @@ vercel --prod
 
 ---
 
+## Contributing
+
+This is a personal portfolio project, so it's not really structured for outside
+contributions — but if you spot a bug or have a suggestion, feel free to open
+an issue:
+
+1. Fork the repo
+2. Create a branch: `git checkout -b fix/something`
+3. Commit your changes: `git commit -m "fix: description of the fix"`
+4. Push and open a Pull Request
+
+---
+
+## Author
+
+**Tanish Singh**
+
+- Email: [tanishsingh866@gmail.com](mailto:tanishsingh866@gmail.com)
+- LinkedIn: [tanish-singh](https://www.linkedin.com/in/tanish-singh-818a46323/)
+- GitHub: [@Tanish866](https://github.com/Tanish866)
+- LeetCode: [singh866](https://leetcode.com/u/singh866/)
+
+---
+
 ## License
 
-This project is personal portfolio source code. Feel free to reference the structure, but please don't reuse the content (name, projects, bio) as your own.
+This project is personal portfolio source code, shared publicly for
+reference. You're welcome to use the code structure and patterns for your
+own portfolio, but please don't reuse the personal content (name, projects,
+bio, resume) as your own.
