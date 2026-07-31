@@ -16,7 +16,7 @@ export default function NotFound() {
       >
         <h1 className="font-display text-7xl sm:text-9xl font-bold gradient-text mb-4">404</h1>
         <p className="text-white/60 text-lg mb-8">
-          This page doesn't exist — but the rest of the site does.
+          This page doesn&apos;t exist — but the rest of the site does.
         </p>
         <MagneticButton as={Link} to="/" variant="primary">
           <Home size={18} /> Back to Home
