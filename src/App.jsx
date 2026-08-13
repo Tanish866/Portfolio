@@ -4,7 +4,6 @@ import ErrorBoundary from './components/layout/ErrorBoundary'
 import Loader from './components/layout/Loader'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
-import CustomCursor from './components/layout/CustomCursor'
 import ScrollProgress from './components/layout/ScrollProgress'
 import Hero from './components/sections/Hero'
 import useSmoothScroll from './hooks/useSmoothScroll'
@@ -52,7 +51,6 @@ export default function App() {
       <a href="#main-content" className="skip-link">Skip to main content</a>
       <div className="noise-overlay bg-noise" />
       <Loader />
-      <CustomCursor />
       <ScrollProgress />
       <Navbar />
       <main id="main-content" className="relative">

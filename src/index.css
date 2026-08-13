@@ -20,13 +20,6 @@ body {
 
 body {
   font-family: 'Inter', sans-serif;
-  cursor: none;
-}
-
-@media (max-width: 768px), (hover: none) {
-  body {
-    cursor: auto;
-  }
 }
 
 h1,
